@@ -1,0 +1,109 @@
+breast_cancer  non-private   eps=    inf test=0.962 train=1.000 (0.6s)
+breast_cancer  weight-decay  eps=    inf test=0.963 train=1.000 (0.6s)
+breast_cancer  clip-only     eps=    inf test=0.925 train=0.958 (0.3s)
+breast_cancer  dp-eps0.5     eps=   0.50 test=0.845 train=0.896 (0.5s)
+breast_cancer  dp-eps1       eps=   1.00 test=0.899 train=0.945 (0.5s)
+breast_cancer  dp-eps2       eps=   2.00 test=0.918 train=0.956 (0.5s)
+breast_cancer  dp-eps4       eps=   4.00 test=0.923 train=0.957 (0.5s)
+breast_cancer  dp-eps8       eps=   8.00 test=0.926 train=0.959 (0.6s)
+breast_cancer  dp-eps16      eps=  15.99 test=0.925 train=0.959 (0.4s)
+digits         non-private   eps=    inf test=0.952 train=1.000 (1.7s)
+digits         weight-decay  eps=    inf test=0.950 train=0.991 (2.1s)
+digits         clip-only     eps=    inf test=0.869 train=0.907 (1.5s)
+digits         dp-eps0.5     eps=   0.50 test=0.298 train=0.322 (1.9s)
+digits         dp-eps1       eps=   1.00 test=0.617 train=0.650 (2.0s)
+digits         dp-eps2       eps=   2.00 test=0.817 train=0.852 (2.0s)
+digits         dp-eps4       eps=   4.00 test=0.862 train=0.896 (2.0s)
+digits         dp-eps8       eps=   8.00 test=0.867 train=0.905 (1.9s)
+digits         dp-eps16      eps=  16.00 test=0.870 train=0.906 (2.0s)
+synthetic      non-private   eps=    inf test=0.701 train=1.000 (1.9s)
+synthetic      weight-decay  eps=    inf test=0.736 train=0.992 (1.8s)
+synthetic      clip-only     eps=    inf test=0.624 train=0.693 (1.4s)
+synthetic      dp-eps0.5     eps=   0.50 test=0.355 train=0.372 (2.0s)
+synthetic      dp-eps1       eps=   1.00 test=0.440 train=0.472 (2.3s)
+synthetic      dp-eps2       eps=   2.00 test=0.546 train=0.599 (2.6s)
+synthetic      dp-eps4       eps=   4.00 test=0.604 train=0.663 (2.1s)
+synthetic      dp-eps8       eps=   8.00 test=0.619 train=0.683 (2.4s)
+synthetic      dp-eps16      eps=  15.98 test=0.623 train=0.691 (2.3s)
+          dataset       setting attack  eps_theory   sigma  test_acc  test_acc_sd  train_acc    auc  auc_sd    adv   tpr1  tpr01  eps_emp  eps_emp_max
+0   breast_cancer   non-private   loss         inf   0.000     0.962        0.013      1.000  0.500   0.030  0.077  0.011  0.003    0.000        0.000
+1   breast_cancer   non-private  mentr         inf   0.000     0.962        0.013      1.000  0.500   0.030  0.077  0.011  0.003    0.000        0.000
+2   breast_cancer   non-private   lira         inf   0.000     0.962        0.013      1.000  0.531   0.028  0.092  0.023  0.011    0.000        0.000
+3   breast_cancer  weight-decay   loss         inf   0.000     0.963        0.015      1.000  0.500   0.032  0.078  0.011  0.003    0.000        0.000
+4   breast_cancer  weight-decay  mentr         inf   0.000     0.963        0.015      1.000  0.500   0.032  0.078  0.011  0.003    0.000        0.000
+5   breast_cancer  weight-decay   lira         inf   0.000     0.963        0.015      1.000  0.544   0.024  0.113  0.025  0.016    0.000        0.000
+6   breast_cancer     clip-only   loss         inf   0.000     0.925        0.019      0.958  0.500   0.028  0.061  0.012  0.003    0.000        0.000
+7   breast_cancer     clip-only  mentr         inf   0.000     0.925        0.019      0.958  0.500   0.028  0.061  0.012  0.003    0.000        0.000
+8   breast_cancer     clip-only   lira         inf   0.000     0.925        0.019      0.958  0.497   0.029  0.056  0.019  0.007    0.000        0.000
+9   breast_cancer     dp-eps0.5   loss       0.500  35.272     0.845        0.043      0.896  0.513   0.034  0.076  0.020  0.005    0.000        0.000
+10  breast_cancer     dp-eps0.5  mentr       0.500  35.272     0.845        0.043      0.896  0.513   0.034  0.076  0.020  0.005    0.000        0.000
+11  breast_cancer     dp-eps0.5   lira       0.500  35.272     0.845        0.043      0.896  0.521   0.029  0.084  0.017  0.005    0.000        0.000
+12  breast_cancer       dp-eps1   loss       1.000  17.897     0.899        0.028      0.945  0.507   0.034  0.078  0.017  0.006    0.000        0.000
+13  breast_cancer       dp-eps1  mentr       1.000  17.897     0.899        0.028      0.945  0.507   0.034  0.078  0.017  0.006    0.000        0.000
+14  breast_cancer       dp-eps1   lira       1.000  17.897     0.899        0.028      0.945  0.525   0.028  0.089  0.022  0.005    0.000        0.000
+15  breast_cancer       dp-eps2   loss       2.000   9.202     0.918        0.021      0.956  0.503   0.031  0.071  0.013  0.002    0.000        0.000
+16  breast_cancer       dp-eps2  mentr       2.000   9.202     0.918        0.021      0.956  0.503   0.031  0.071  0.013  0.002    0.000        0.000
+17  breast_cancer       dp-eps2   lira       2.000   9.202     0.918        0.021      0.956  0.527   0.032  0.096  0.028  0.011    0.004        0.070
+18  breast_cancer       dp-eps4   loss       3.999   4.844     0.923        0.017      0.958  0.502   0.029  0.069  0.012  0.002    0.000        0.000
+19  breast_cancer       dp-eps4  mentr       3.999   4.844     0.923        0.017      0.958  0.502   0.029  0.069  0.012  0.002    0.000        0.000
+20  breast_cancer       dp-eps4   lira       3.999   4.844     0.923        0.017      0.958  0.516   0.037  0.081  0.026  0.010    0.007        0.120
+21  breast_cancer       dp-eps8   loss       7.999   2.648     0.926        0.018      0.959  0.501   0.028  0.068  0.011  0.003    0.000        0.000
+22  breast_cancer       dp-eps8  mentr       7.999   2.648     0.926        0.018      0.959  0.501   0.028  0.068  0.011  0.003    0.000        0.000
+23  breast_cancer       dp-eps8   lira       7.999   2.648     0.926        0.018      0.959  0.508   0.034  0.068  0.029  0.009    0.020        0.327
+24  breast_cancer      dp-eps16   loss      15.989   1.542     0.925        0.017      0.959  0.501   0.028  0.067  0.011  0.003    0.000        0.000
+25  breast_cancer      dp-eps16  mentr      15.989   1.542     0.925        0.017      0.959  0.501   0.028  0.067  0.011  0.003    0.000        0.000
+26  breast_cancer      dp-eps16   lira      15.989   1.542     0.925        0.017      0.959  0.504   0.032  0.058  0.027  0.008    0.000        0.000
+27         digits   non-private   loss         inf   0.000     0.952        0.010      1.000  0.533   0.018  0.095  0.011  0.002    0.563        1.672
+28         digits   non-private  mentr         inf   0.000     0.952        0.010      1.000  0.533   0.018  0.095  0.012  0.002    0.579        1.018
+29         digits   non-private   lira         inf   0.000     0.952        0.010      1.000  0.600   0.014  0.148  0.051  0.019    0.400        0.996
+30         digits  weight-decay   loss         inf   0.000     0.950        0.010      0.991  0.534   0.017  0.080  0.012  0.001    0.021        0.318
+31         digits  weight-decay  mentr         inf   0.000     0.950        0.010      0.991  0.535   0.017  0.081  0.011  0.002    0.048        0.412
+32         digits  weight-decay   lira         inf   0.000     0.950        0.010      0.991  0.593   0.024  0.140  0.042  0.012    0.347        0.894
+33         digits     clip-only   loss         inf   0.000     0.869        0.017      0.907  0.526   0.018  0.062  0.011  0.002    0.000        0.000
+34         digits     clip-only  mentr         inf   0.000     0.869        0.017      0.907  0.526   0.018  0.062  0.010  0.002    0.000        0.000
+35         digits     clip-only   lira         inf   0.000     0.869        0.017      0.907  0.533   0.017  0.070  0.019  0.004    0.000        0.000
+36         digits     dp-eps0.5   loss       0.500  33.477     0.298        0.051      0.322  0.516   0.012  0.050  0.011  0.001    0.000        0.000
+37         digits     dp-eps0.5  mentr       0.500  33.477     0.298        0.051      0.322  0.515   0.012  0.047  0.011  0.001    0.000        0.000
+38         digits     dp-eps0.5   lira       0.500  33.477     0.298        0.051      0.322  0.492   0.015  0.025  0.011  0.001    0.000        0.000
+39         digits       dp-eps1   loss       1.000  16.976     0.617        0.058      0.650  0.522   0.012  0.057  0.010  0.001    0.000        0.000
+40         digits       dp-eps1  mentr       1.000  16.976     0.617        0.058      0.650  0.522   0.012  0.058  0.010  0.001    0.000        0.000
+41         digits       dp-eps1   lira       1.000  16.976     0.617        0.058      0.650  0.504   0.016  0.034  0.013  0.001    0.000        0.000
+42         digits       dp-eps2   loss       2.000   8.724     0.817        0.025      0.852  0.525   0.018  0.058  0.011  0.002    0.000        0.000
+43         digits       dp-eps2  mentr       2.000   8.724     0.817        0.025      0.852  0.525   0.018  0.058  0.010  0.002    0.000        0.000
+44         digits       dp-eps2   lira       2.000   8.724     0.817        0.025      0.852  0.519   0.016  0.056  0.012  0.001    0.002        0.027
+45         digits       dp-eps4   loss       4.000   4.602     0.862        0.021      0.896  0.527   0.019  0.062  0.011  0.002    0.000        0.000
+46         digits       dp-eps4  mentr       4.000   4.602     0.862        0.021      0.896  0.527   0.019  0.062  0.011  0.002    0.000        0.000
+47         digits       dp-eps4   lira       4.000   4.602     0.862        0.021      0.896  0.530   0.013  0.067  0.013  0.002    0.000        0.000
+48         digits       dp-eps8   loss       7.999   2.545     0.867        0.022      0.905  0.527   0.019  0.063  0.011  0.001    0.000        0.000
+49         digits       dp-eps8  mentr       7.999   2.545     0.867        0.022      0.905  0.527   0.019  0.064  0.011  0.001    0.000        0.000
+50         digits       dp-eps8   lira       7.999   2.545     0.867        0.022      0.905  0.537   0.017  0.077  0.018  0.003    0.002        0.025
+51         digits      dp-eps16   loss      15.998   1.532     0.870        0.019      0.906  0.527   0.018  0.063  0.010  0.002    0.000        0.000
+52         digits      dp-eps16  mentr      15.998   1.532     0.870        0.019      0.906  0.527   0.018  0.061  0.010  0.002    0.000        0.000
+53         digits      dp-eps16   lira      15.998   1.532     0.870        0.019      0.906  0.539   0.018  0.079  0.018  0.003    0.000        0.001
+54      synthetic   non-private   loss         inf   0.000     0.701        0.013      1.000  0.688   0.012  0.483  0.012  0.002    3.799        4.105
+55      synthetic   non-private  mentr         inf   0.000     0.701        0.013      1.000  0.689   0.012  0.485  0.012  0.002    3.734        4.100
+56      synthetic   non-private   lira         inf   0.000     0.701        0.013      1.000  0.804   0.009  0.465  0.133  0.050    2.188        2.566
+57      synthetic  weight-decay   loss         inf   0.000     0.736        0.012      0.992  0.674   0.012  0.356  0.012  0.003    2.464        3.327
+58      synthetic  weight-decay  mentr         inf   0.000     0.736        0.012      0.992  0.675   0.012  0.358  0.012  0.003    2.458        3.229
+59      synthetic  weight-decay   lira         inf   0.000     0.736        0.012      0.992  0.797   0.012  0.440  0.142  0.060    2.289        2.850
+60      synthetic     clip-only   loss         inf   0.000     0.624        0.010      0.692  0.555   0.011  0.100  0.013  0.002    0.000        0.000
+61      synthetic     clip-only  mentr         inf   0.000     0.624        0.010      0.692  0.555   0.011  0.101  0.013  0.002    0.000        0.000
+62      synthetic     clip-only   lira         inf   0.000     0.624        0.010      0.692  0.586   0.012  0.138  0.019  0.002    0.019        0.212
+63      synthetic     dp-eps0.5   loss       0.500  26.994     0.355        0.028      0.372  0.521   0.015  0.049  0.011  0.003    0.000        0.000
+64      synthetic     dp-eps0.5  mentr       0.500  26.994     0.355        0.028      0.372  0.520   0.015  0.050  0.011  0.003    0.000        0.000
+65      synthetic     dp-eps0.5   lira       0.500  26.994     0.355        0.028      0.372  0.502   0.014  0.027  0.012  0.003    0.000        0.000
+66      synthetic       dp-eps1   loss       1.000  13.696     0.440        0.025      0.472  0.531   0.015  0.066  0.011  0.002    0.000        0.000
+67      synthetic       dp-eps1  mentr       1.000  13.696     0.440        0.025      0.472  0.531   0.015  0.066  0.011  0.002    0.000        0.000
+68      synthetic       dp-eps1   lira       1.000  13.696     0.440        0.025      0.472  0.508   0.013  0.036  0.012  0.002    0.000        0.000
+69      synthetic       dp-eps2   loss       2.000   7.053     0.546        0.018      0.599  0.544   0.011  0.085  0.013  0.002    0.000        0.000
+70      synthetic       dp-eps2  mentr       2.000   7.053     0.546        0.018      0.599  0.544   0.011  0.085  0.013  0.002    0.000        0.000
+71      synthetic       dp-eps2   lira       2.000   7.053     0.546        0.018      0.599  0.523   0.012  0.051  0.014  0.001    0.000        0.000
+72      synthetic       dp-eps4   loss       3.999   3.740     0.604        0.013      0.663  0.550   0.011  0.091  0.013  0.002    0.000        0.000
+73      synthetic       dp-eps4  mentr       3.999   3.740     0.604        0.013      0.663  0.551   0.011  0.092  0.013  0.002    0.000        0.000
+74      synthetic       dp-eps4   lira       3.999   3.740     0.604        0.013      0.663  0.555   0.013  0.093  0.018  0.004    0.000        0.000
+75      synthetic       dp-eps8   loss       7.996   2.099     0.619        0.010      0.682  0.553   0.011  0.098  0.012  0.002    0.003        0.054
+76      synthetic       dp-eps8  mentr       7.996   2.099     0.619        0.010      0.682  0.553   0.011  0.097  0.012  0.002    0.000        0.000
+77      synthetic       dp-eps8   lira       7.996   2.099     0.619        0.010      0.682  0.572   0.012  0.115  0.018  0.004    0.000        0.000
+78      synthetic      dp-eps16   loss      15.981   1.303     0.623        0.008      0.690  0.554   0.011  0.098  0.012  0.002    0.000        0.000
+79      synthetic      dp-eps16  mentr      15.981   1.303     0.623        0.008      0.690  0.555   0.011  0.099  0.013  0.002    0.000        0.000
+80      synthetic      dp-eps16   lira      15.981   1.303     0.623        0.008      0.690  0.583   0.012  0.132  0.019  0.003    0.010        0.156

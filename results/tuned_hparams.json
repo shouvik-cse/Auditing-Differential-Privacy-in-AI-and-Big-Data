@@ -1,0 +1,23 @@
+{
+  "breast_cancer": {
+    "lr": 0.02,
+    "batch": 128,
+    "epochs": 20,
+    "clip": 2.0,
+    "val_acc_mean_eps1_eps4": 0.9437
+  },
+  "digits": {
+    "lr": 0.05,
+    "batch": 128,
+    "epochs": 60,
+    "clip": 0.5,
+    "val_acc_mean_eps1_eps4": 0.7819
+  },
+  "synthetic": {
+    "lr": 0.05,
+    "batch": 128,
+    "epochs": 60,
+    "clip": 0.5,
+    "val_acc_mean_eps1_eps4": 0.5085
+  }
+}
