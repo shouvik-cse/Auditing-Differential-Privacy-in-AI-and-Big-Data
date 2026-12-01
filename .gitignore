@@ -5,3 +5,4 @@ paper/*.log
 paper/*.bbl
 paper/*.blg
 paper/*.out
+.pytest_cache/

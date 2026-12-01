@@ -1,5 +1,7 @@
 # How Private Is Private Enough? Auditing DP Learning with Membership Inference
 
+[![CI](https://github.com/shouvik-cse/Auditing-Differential-Privacy-in-AI-and-Big-Data/actions/workflows/ci.yml/badge.svg)](https://github.com/shouvik-cse/Auditing-Differential-Privacy-in-AI-and-Big-Data/actions/workflows/ci.yml)
+
 An empirical study of **data privacy in AI and big data**. We train machine-learning
 models with and without **differential privacy (DP-SGD)**, attack them with
 **membership inference attacks** (loss, modified entropy, LiRA), and measure the
@@ -39,6 +41,7 @@ experiments/
   run_scale.py        data-scale study
   make_figures.py     figures/  (PDF + PNG)
   make_tables.py      paper/tables.tex
+tests/                unit tests (pytest)
 results/              CSV outputs (raw per-model and aggregated)
 paper/                IEEE LaTeX paper: main.tex, refs.bib (30 refs), tables.tex, figures/
 ```
@@ -52,6 +55,16 @@ pip install -r requirements.txt
 
 Then upload `paper/` to Overleaf (it has `IEEEtran`) and compile `main.tex`.
 A pre-built PDF of the paper is in `paper/paper.pdf`.
+
+## Tests
+
+```bash
+pip install pytest
+pytest -v
+```
+
+GitHub Actions runs the tests on Python 3.10-3.12 on every push. Click **Run workflow** on the Actions tab
+to also reproduce the full study and download the results.
 
 ## Correctness checks
 
